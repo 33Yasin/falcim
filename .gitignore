@@ -1,0 +1,54 @@
+# =======================
+# Genel
+# =======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# =======================
+# Node.js Backend (server)
+# =======================
+server/node_modules/
+server/.env
+server/dist/
+server/build/
+server/npm-debug.log*
+server/yarn-debug.log*
+server/yarn-error.log*
+server/.next/
+server/.cache/
+server/.pnp.*
+server/*.local
+server/.parcel-cache/
+
+# =======================
+# Frontend React + TailwindCSS (client)
+# =======================
+client/node_modules/
+client/build/
+client/dist/
+client/.env
+client/.cache/
+client/.next/
+client/.pnp.*
+client/*.local
+client/.parcel-cache/
+client/.tailwindcache
+client/.turbo/          # Eğer TurboRepo kullanıyorsan
+client/out/             # Eğer Next.js export kullanıyorsan
+client/.vercel/         # Vercel deploy cache
+
+# =======================
+# Python backend (opsiyonel)
+# =======================
+server/__pycache__/
+server/*.py[cod]
+server/venv/
+server/env/
+server/.pytest_cache/
