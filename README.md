@@ -2,6 +2,11 @@
 
 Geleceğiniz fincanınızda saklı. Kadim bilgeliğe ulaşmak için rehberinizi takip edin. Falcim, yapay zeka destekli, modern bir arayüze sahip olan birinci sınıf bir kahve falı ve mistik enerji okuma web asistanıdır.
 
+<img width="1902" height="905" alt="falcim_ui_1" src="https://github.com/user-attachments/assets/dbe16892-a1df-449b-aaf8-14a646fb5e73" />
+
+<img width="1903" height="908" alt="falcim_ui_2" src="https://github.com/user-attachments/assets/08cdac65-5364-4587-9c9e-f5541194ad88" />
+
+
 ## ✨ Öne Çıkan Özellikler
 
 - **🤖 Yapay Zeka (Gemini 1.5) Altyapısı**: Kullanıcının girdiği tasvirleri veya fincan fotoğraflarını güçlü Google Gemini Visiom ve AI modellerini kullanarak derinlemesine analiz eder.
