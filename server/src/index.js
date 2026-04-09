@@ -5,6 +5,7 @@ import { pool } from "./config/db.js";
 
 // Rotalarımızı import ediyoruz
 import readingRoutes from "./routes/readingRoutes.js";
+import authRoutes from "./routes/authRoutes.js";
 
 dotenv.config();
 
@@ -15,6 +16,7 @@ app.use(cors());
 app.use(express.json());
 
 // API Rotalarını uygulamaya bağlıyoruz
+app.use("/api/auth", authRoutes);
 app.use("/api", readingRoutes);
 
 app.get("/", (req, res) => {
